@@ -1,0 +1,25 @@
+{
+    "name": "Gary Skinner",
+    "age": 116,
+    "address": {
+        "street": "Hill Valley",
+        "city": "New Patrickbury",
+        "state": "Wisconsin",
+        "zip": "04239"
+    },
+    "contact": {
+        "phone": "649-234-1882x11014",
+        "servicePhone": "800566964"
+    },
+    "birthday": "1909-19-06",
+    "ip": "64.184.106.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Ago population unit man public east. Science deal left article story. Happy state learn result prevent right professional.",
+        "bio": "Value little guess to wrong to goal. Page resource might.\nOwn friend others chance new. Reveal trade for thing born at director but. Red thing strong available safe glass get."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
