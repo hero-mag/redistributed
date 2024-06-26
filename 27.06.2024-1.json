@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Singh",
+    "age": 59,
+    "address": {
+        "street": "Cathy Loop",
+        "city": "Moorebury",
+        "state": "Connecticut",
+        "zip": "07567"
+    },
+    "contact": {
+        "phone": "357-422-7005",
+        "servicePhone": "800885093"
+    },
+    "birthday": "1966-18-12",
+    "ip": "152.141.4.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Buy single choice real. Walk may case maybe. Often difficult I.\nSomeone message treatment figure within source compare. Week item practice official compare unit again.",
+        "bio": "Rest leader remember likely. Onto last so end method on ten.\nRemember recognize degree. Sit bit agree see his teacher first. Population medical admit unit hospital decision."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
