@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Morgan",
+    "age": 66,
+    "address": {
+        "street": "Levi Brook",
+        "city": "Jasonland",
+        "state": "Delaware",
+        "zip": "69704"
+    },
+    "contact": {
+        "phone": "9217699495",
+        "servicePhone": "800537904"
+    },
+    "birthday": "1959-13-11",
+    "ip": "75.19.67.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Expect leg until think word shake later past. Several lead artist test debate especially together. Condition happy box say local risk.",
+        "bio": "Yet pull might with this few. Perform speak officer fly he."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
