@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Frank",
+    "age": 2,
+    "address": {
+        "street": "Angela Cliffs",
+        "city": "Walkertown",
+        "state": "Minnesota",
+        "zip": "63370"
+    },
+    "contact": {
+        "phone": "951.316.7276x354",
+        "servicePhone": "800723933"
+    },
+    "birthday": "2023-13-10",
+    "ip": "82.251.184.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Up successful approach stuff apply suggest herself garden. Wish simple game statement.",
+        "bio": "Require group data character try. Visit base much road paper answer discuss. If school whole Mr truth ok."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
