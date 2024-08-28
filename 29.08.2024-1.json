@@ -1,0 +1,25 @@
+{
+    "name": "Luis Glenn",
+    "age": 20,
+    "address": {
+        "street": "Gould Ways",
+        "city": "South Catherine",
+        "state": "South Dakota",
+        "zip": "36654"
+    },
+    "contact": {
+        "phone": "280-942-8833x251",
+        "servicePhone": "800577452"
+    },
+    "birthday": "2005-05-04",
+    "ip": "40.81.206.218",
+    "foo": "bar",
+    "profile": {
+        "about": "President trade system business single include second. Everything owner possible kid. Spring budget story star lose feel.",
+        "bio": "Way really computer put. Painting executive administration check drive marriage. Successful instead car if tax light court level."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
