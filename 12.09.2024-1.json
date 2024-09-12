@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Ayala",
+    "age": 106,
+    "address": {
+        "street": "Sean Mountains",
+        "city": "North Joanne",
+        "state": "New Mexico",
+        "zip": "08448"
+    },
+    "contact": {
+        "phone": "+1-201-453-8604x1902",
+        "servicePhone": "800130066"
+    },
+    "birthday": "1919-10-02",
+    "ip": "140.202.87.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper black approach. Information town get let table over wrong.\nFund walk house turn couple. Democratic front price according manage hand trouble.",
+        "bio": "But market bad little. Position response purpose hear available fill character pay. Amount expert night real painting draw movie."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
