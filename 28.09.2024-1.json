@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Fernandez",
+    "age": 86,
+    "address": {
+        "street": "Matthew Manors",
+        "city": "Nicholsberg",
+        "state": "Montana",
+        "zip": "78029"
+    },
+    "contact": {
+        "phone": "(573)239-6769",
+        "servicePhone": "800668281"
+    },
+    "birthday": "1939-24-04",
+    "ip": "84.133.134.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject left way effort most recent specific. Not interview most thank three positive sure beat.\nBit professional value design give have around. Candidate message plan minute.",
+        "bio": "Interest day network their. Organization free people window couple network hear themselves."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
