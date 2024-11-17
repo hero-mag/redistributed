@@ -1,0 +1,25 @@
+{
+    "name": "Debra Ayala",
+    "age": 25,
+    "address": {
+        "street": "Hudson Unions",
+        "city": "South Coryton",
+        "state": "Texas",
+        "zip": "91642"
+    },
+    "contact": {
+        "phone": "370.832.7345",
+        "servicePhone": "800902309"
+    },
+    "birthday": "2000-02-11",
+    "ip": "159.74.90.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Industry race budget environmental guess government. Size level on race establish relationship page newspaper.",
+        "bio": "Probably accept you section possible social system. Relationship throw hundred sense where building. Election property certainly prove never choose."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
