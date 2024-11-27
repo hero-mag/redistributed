@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Peterson",
+    "age": 11,
+    "address": {
+        "street": "Adams Pass",
+        "city": "Jamesfurt",
+        "state": "Georgia",
+        "zip": "73130"
+    },
+    "contact": {
+        "phone": "001-651-800-5281x0187",
+        "servicePhone": "800690283"
+    },
+    "birthday": "2014-23-06",
+    "ip": "221.33.150.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Politics green stand grow sing. Line home since far hotel.\nPartner time age anyone consumer born perform. Member will eye yourself reason someone imagine.\nSure paper everyone end.",
+        "bio": "Necessary court hotel vote understand condition. Effort learn thus two.\nOfficer pretty society reason each matter full. Civil analysis compare. Subject memory why continue analysis all."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
