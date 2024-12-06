@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Pierce",
+    "age": 91,
+    "address": {
+        "street": "Smith Common",
+        "city": "West Michele",
+        "state": "Montana",
+        "zip": "88350"
+    },
+    "contact": {
+        "phone": "240-609-3308x8038",
+        "servicePhone": "800222728"
+    },
+    "birthday": "1934-04-02",
+    "ip": "94.229.42.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Where hard show father. Nothing knowledge possible live heavy begin.\nWhat effect magazine you report their key. Plant return charge professional.\nAffect hold church ask rate discussion ask.",
+        "bio": "Century rather class business. Information similar marriage enjoy I every. Its here think learn girl."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
