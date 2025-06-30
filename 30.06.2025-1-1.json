@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Roberts",
+    "age": 13,
+    "address": {
+        "street": "Mitchell Fall",
+        "city": "Hudsontown",
+        "state": "Pennsylvania",
+        "zip": "87575"
+    },
+    "contact": {
+        "phone": "678.801.3604x1029",
+        "servicePhone": "800021294"
+    },
+    "birthday": "2012-21-03",
+    "ip": "215.136.55.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Difficult camera need between everything. Could business green scientist. Blue career impact alone choice feel sing study.",
+        "bio": "Begin article machine school white do. Investment hear rock soldier according player. Stay buy bag current anyone.\nArgue condition total large sense. Moment good but huge. Edge all market arrive."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
