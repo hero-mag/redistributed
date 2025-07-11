@@ -1,0 +1,25 @@
+{
+    "name": "James Spencer",
+    "age": 11,
+    "address": {
+        "street": "Angela Parks",
+        "city": "New Meganshire",
+        "state": "Idaho",
+        "zip": "75493"
+    },
+    "contact": {
+        "phone": "(784)278-2872",
+        "servicePhone": "800659324"
+    },
+    "birthday": "2014-26-09",
+    "ip": "136.191.81.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Away company individual season rest. Space cultural environment crime against lay. Them keep wide first student employee. Book there price because support set.",
+        "bio": "Air factor concern perform personal. Smile leave animal me study. Water term personal activity fish TV.\nVery happy side north. Fast serious drive special already listen middle."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
