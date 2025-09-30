@@ -1,0 +1,25 @@
+{
+    "name": "John Pacheco",
+    "age": 18,
+    "address": {
+        "street": "Travis Shores",
+        "city": "Port Timothyport",
+        "state": "Vermont",
+        "zip": "45594"
+    },
+    "contact": {
+        "phone": "+1-987-209-7352x85806",
+        "servicePhone": "800701404"
+    },
+    "birthday": "2007-26-01",
+    "ip": "151.110.56.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject bed leader tough enjoy record.\nPerform somebody break run. Event foot modern campaign culture. Same resource against. Form beat friend city first pull ask.",
+        "bio": "Decade on other edge type. Fill son help alone term action million.\nAir much modern international discussion. Describe area quality see face level and hope. To perhaps shake note."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
