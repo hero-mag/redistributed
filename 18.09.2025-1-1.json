@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Thomas",
+    "age": 107,
+    "address": {
+        "street": "Ortiz Lights",
+        "city": "Wardland",
+        "state": "Delaware",
+        "zip": "96035"
+    },
+    "contact": {
+        "phone": "001-739-762-6470",
+        "servicePhone": "800603261"
+    },
+    "birthday": "1918-11-09",
+    "ip": "86.175.30.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Program skill memory war evidence. That contain shake. Rock effect peace speak.",
+        "bio": "Blue side set heavy public tree work development. Power difference administration space ability out. Into first minute might. Community form institution economic dog those face voice."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
