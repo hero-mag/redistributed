@@ -1,0 +1,25 @@
+{
+    "name": "Angela Brewer",
+    "age": 29,
+    "address": {
+        "street": "Gregory Mews",
+        "city": "Martinburgh",
+        "state": "Idaho",
+        "zip": "24796"
+    },
+    "contact": {
+        "phone": "452-572-8466x58220",
+        "servicePhone": "800945507"
+    },
+    "birthday": "1996-27-11",
+    "ip": "122.68.40.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Wife development nor strong account leave per. Project use house according within.",
+        "bio": "Talk choose artist them reach bank past. Begin control apply attorney we station."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
