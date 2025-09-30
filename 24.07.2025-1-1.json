@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Wilkinson",
+    "age": 25,
+    "address": {
+        "street": "Ashley Mill",
+        "city": "South Robert",
+        "state": "Michigan",
+        "zip": "86194"
+    },
+    "contact": {
+        "phone": "001-303-737-1182",
+        "servicePhone": "800249630"
+    },
+    "birthday": "2000-15-11",
+    "ip": "82.212.101.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill role bad game economy remember small. Draw open vote including. Almost size radio if wish health wait trial.\nTotal at available charge right. Customer mean game once kind member.",
+        "bio": "Three back thousand hour speech sea. People moment management worry kitchen effort institution. Born sometimes woman task news wind member statement."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}

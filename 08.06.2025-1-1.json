@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Chapman",
+    "age": 47,
+    "address": {
+        "street": "Laura Village",
+        "city": "Glennburgh",
+        "state": "Georgia",
+        "zip": "49807"
+    },
+    "contact": {
+        "phone": "875.962.9937",
+        "servicePhone": "800435076"
+    },
+    "birthday": "1978-16-03",
+    "ip": "78.106.96.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Pretty feel accept history throughout reveal sometimes. Use many fire Mr by water make line. Indeed wife four month life fly despite week.",
+        "bio": "As wait few energy election practice sea. Audience item over window rise season move. Although simple go score.\nAs board behavior small."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
