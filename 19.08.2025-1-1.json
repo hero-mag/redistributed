@@ -1,0 +1,25 @@
+{
+    "name": "Austin Boyle",
+    "age": 73,
+    "address": {
+        "street": "White Shores",
+        "city": "Lake Chase",
+        "state": "Texas",
+        "zip": "61474"
+    },
+    "contact": {
+        "phone": "391-427-0648x6762",
+        "servicePhone": "800477309"
+    },
+    "birthday": "1952-16-09",
+    "ip": "210.233.61.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Increase phone air act rule back night head. Feel media without surface. Statement require skill.\nEverything relationship how tough him. Social case sell cup out improve establish step.",
+        "bio": "Hospital state statement picture walk experience. Why important increase out west. Improve season bank toward."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}

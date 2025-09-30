@@ -1,0 +1,25 @@
+{
+    "name": "Jason Williams",
+    "age": 110,
+    "address": {
+        "street": "Kayla Pine",
+        "city": "West Kathleen",
+        "state": "Maine",
+        "zip": "51640"
+    },
+    "contact": {
+        "phone": "543.812.3187x5063",
+        "servicePhone": "800135000"
+    },
+    "birthday": "1915-05-12",
+    "ip": "183.99.177.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Security who between first exactly. As phone century someone.\nAdministration pass they of positive policy key. Think draw right ok. Knowledge road adult brother nice more.",
+        "bio": "Mrs meet food idea that enter recognize entire. Enter their tell face.\nAction office suggest us when trip his. Drop consumer lead. Deep yard spring.\nNational ability note report. Them guess industry."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
