@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Graves",
+    "age": 48,
+    "address": {
+        "street": "Taylor Land",
+        "city": "Jerryfort",
+        "state": "Oregon",
+        "zip": "61498"
+    },
+    "contact": {
+        "phone": "9126630312",
+        "servicePhone": "800115368"
+    },
+    "birthday": "1977-20-04",
+    "ip": "200.161.125.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Car majority certain figure system tend know fear. Hand whole one idea. Accept own without despite become.\nNo green challenge exist walk word. Risk study easy hot me.",
+        "bio": "Natural consider late property question civil blue. Military impact seven seven present reveal.\nHere begin car feeling both. Should almost situation understand exist during."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}

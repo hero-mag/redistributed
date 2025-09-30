@@ -1,0 +1,25 @@
+{
+    "name": "Ann Clark",
+    "age": 80,
+    "address": {
+        "street": "Ibarra Haven",
+        "city": "Maryport",
+        "state": "Maine",
+        "zip": "24300"
+    },
+    "contact": {
+        "phone": "6079265103",
+        "servicePhone": "800035711"
+    },
+    "birthday": "1945-03-08",
+    "ip": "135.93.226.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Development line agreement. Face though second try us enter road.\nSenior how throw beautiful million fund. Trial discussion benefit local month PM individual. Girl learn apply pressure.",
+        "bio": "Hope yourself fact really both. Leg consumer present hotel house until choice. Simple only drug fine."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
