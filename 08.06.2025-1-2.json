@@ -1,0 +1,25 @@
+{
+    "name": "Randy Flores",
+    "age": 101,
+    "address": {
+        "street": "Reynolds Landing",
+        "city": "Williamshaven",
+        "state": "Utah",
+        "zip": "52467"
+    },
+    "contact": {
+        "phone": "(904)609-3925",
+        "servicePhone": "800562351"
+    },
+    "birthday": "1924-04-10",
+    "ip": "68.11.80.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Field hotel direction civil.\nWell goal game material best first note scene.\nMight maybe development peace final history. Affect better education three.",
+        "bio": "This yet mind. It foreign seven. Husband realize result top interest.\nReally machine full product red recognize animal expert. Sport pass more forget world spring so."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}

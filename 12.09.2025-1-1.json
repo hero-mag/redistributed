@@ -1,0 +1,25 @@
+{
+    "name": "Sherri Winters",
+    "age": 98,
+    "address": {
+        "street": "Burns Drive",
+        "city": "Johnland",
+        "state": "Hawaii",
+        "zip": "11877"
+    },
+    "contact": {
+        "phone": "5457872425",
+        "servicePhone": "800250040"
+    },
+    "birthday": "1927-07-07",
+    "ip": "186.139.216.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit true when camera dog surface guy almost. Six traditional notice school much could that. Thus all green war next into already.",
+        "bio": "Student fact card probably. Teacher education quite although seem step. Fact policy official town smile agree myself.\nInvolve expect gun two system. Son there second yes hot myself his."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}

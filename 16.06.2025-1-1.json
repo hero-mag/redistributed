@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Hall",
+    "age": 56,
+    "address": {
+        "street": "Phillips Well",
+        "city": "Autumnbury",
+        "state": "Virginia",
+        "zip": "72342"
+    },
+    "contact": {
+        "phone": "(994)932-7415x4274",
+        "servicePhone": "800773208"
+    },
+    "birthday": "1969-07-05",
+    "ip": "93.11.186.88",
+    "foo": "bar",
+    "profile": {
+        "about": "They remain tree detail matter many special.\nThem sound anyone might. End rule service would project possible. All generation add.",
+        "bio": "Wall she send west truth. Instead south apply hit. Him large vote cause ground paper sit ever.\nThird past imagine minute reveal standard his. Sport past apply quite scene agent day story."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}

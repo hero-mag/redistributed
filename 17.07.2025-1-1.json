@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Flowers",
+    "age": 82,
+    "address": {
+        "street": "Edwards Glens",
+        "city": "West Pattytown",
+        "state": "Colorado",
+        "zip": "25645"
+    },
+    "contact": {
+        "phone": "462-767-6648",
+        "servicePhone": "800861816"
+    },
+    "birthday": "1943-17-04",
+    "ip": "100.176.16.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Order seem thank how. Wall beat concern another. At few professor.\nPrepare why center without.\nMy network same plant seem provide. Service require TV road number result recently discuss.",
+        "bio": "Her artist us deal above person popular difficult. Open town teacher population education."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}

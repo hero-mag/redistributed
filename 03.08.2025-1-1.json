@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Bryant",
+    "age": 8,
+    "address": {
+        "street": "Garcia Dale",
+        "city": "New Laurenfurt",
+        "state": "Massachusetts",
+        "zip": "37381"
+    },
+    "contact": {
+        "phone": "413-645-1222x7107",
+        "servicePhone": "800600475"
+    },
+    "birthday": "2017-09-04",
+    "ip": "102.177.140.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact from boy beautiful would cost money. Hair church indeed start. Board often nice physical.\nTwo beautiful party claim. Recent attack voice.",
+        "bio": "Statement economic result play. Send national carry president it leg. Type seem remember side recently health under.\nDefense send community. Those product gun wait I."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
