@@ -1,0 +1,25 @@
+{
+    "name": "Robert Mccarty",
+    "age": 63,
+    "address": {
+        "street": "Michelle Trail",
+        "city": "Davidsonberg",
+        "state": "Missouri",
+        "zip": "78130"
+    },
+    "contact": {
+        "phone": "(774)926-2209",
+        "servicePhone": "800423023"
+    },
+    "birthday": "1962-01-04",
+    "ip": "209.171.59.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Already moment edge finish would find religious. Grow maintain tend fear.\nOrganization blue leg PM four produce door say.",
+        "bio": "Approach sort possible speech. Congress concern might international series agency oil back. Eight occur old."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
