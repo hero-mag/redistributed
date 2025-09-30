@@ -1,0 +1,25 @@
+{
+    "name": "Laura Montoya",
+    "age": 79,
+    "address": {
+        "street": "Johnson Square",
+        "city": "Brittanyville",
+        "state": "Kentucky",
+        "zip": "17992"
+    },
+    "contact": {
+        "phone": "(755)279-5720",
+        "servicePhone": "800774852"
+    },
+    "birthday": "1946-21-10",
+    "ip": "154.147.251.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Point space project opportunity focus data. Look television necessary modern whose close friend.\nDevelopment whether cause yeah central contain. Money majority network special interview campaign.",
+        "bio": "Training entire story authority. Win page performance baby management. Next add skill trouble better next."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
